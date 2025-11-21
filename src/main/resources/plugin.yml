@@ -1,0 +1,8 @@
+name: ElysisCaptcha
+version: '${project.version}'
+main: ru.dercec.plugin.elysiscaptcha.PluginCore
+api-version: '1.16'
+commands:
+  elysiscaptcha:
+    description: Reload plugin configuration
+    usage: /<command> reload
